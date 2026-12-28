@@ -1,0 +1,6 @@
+{
+  "name": "Sarpay Translate",
+  "description": "English to Myanmar (Burmese) translator with spoken, formal, and literary registers, pronunciation guide, example sentences, and a saved phrasebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
